@@ -199,6 +199,8 @@ agent_created: true
 
 语言保持简洁、专业，便于之后被转写为 Seedance 提示词。
 
+同一场景分多次生成、或定稿后需要补拍单个镜头时，按[分镜连续性检查表](references/shot-continuity-check.md)记录相邻镜头的接续状态，再提交分镜给用户确认。
+
 **完成后停下，等用户确认。** 未经用户确认，不要自动进入 Seedance 时间轴提示词。
 
 #### 第四步：Seedance 2.0 时间轴提示词
